@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+body{
+    margin: 0;
+    /* overflow-y: hidden; */
+}
+
+.div1{
+    background: #cc4848;
+    width: 100%;
+}
+#title{
+    position: fixed;
+    color: white;
+    width: 100%;
+    text-align: center;
+    text-shadow: 2px 2px 2px black;
+}
+.cat{
+    width: 100%;
+    height: 100%;
+}
+.img-box{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: auto;
+    border: 2px dotted black;
+}
+#bora3i{
+    text-align: center;
+    color: rgb(43, 15, 69);
+    font-size: 50px;
+}
+p{
+    color: rgb(42, 11, 42);
+    text-align: center;
+}
+button{
+    font-size: 20px;
+    color: rgb(42, 11, 42);
+    width: 90px;
+    height: 50px;
+    background: #cc4848;
+    border: 2px solid black;
+    border-radius: 10px;
+    display: block;
+    margin: auto;
+}
+button:hover{
+    background: rgb(42, 11, 42);
+    color: #cc4848;
+    cursor: pointer;
+}
+
+.ol{
+    background: #675050;
+    padding: 100px;
+    width: 60%;
+}
+ol{
+    list-style: upper-roman;
+    
+}
+ol li{
+    background: white;
+}
+ol li:hover{
+    background: #261b1b;
+    color: white;
+    cursor: pointer;
+}
+.pic1{
+    height: 300px;
+    border-radius: 20px;
+}
+table{
+    width: 100%;
+}
+.OL{
+    width: 70%;
+}
+
+
+
+
+ul{
+    list-style: square;
+}
+ul li{
+    background: white;
+}
+ul li:hover{
+    background: #261b1b;
+    color: white;
+}
+.ul{
+    background: #463f9a;
+    padding: 100px;
+    width: 60%;
+}
+ul li:hover{
+    background: #10077b;
+    color: white;
+    cursor: pointer;
+}
+.pic2{
+    height: 300px;
+    border-radius: 20px;
+}
